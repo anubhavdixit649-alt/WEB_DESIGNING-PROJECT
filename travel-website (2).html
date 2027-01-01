@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yatra Diaries</title>
+<style>
+  body { margin: 0; font-family: Arial, sans-serif; background: #f1faf8; color: #12343b; text-align: center; }
+
+  /* Menu bar */
+  nav { background: #006d77; padding: 15px; }
+  nav a { color: white; margin: 10px; text-decoration: none; font-weight: bold; }
+  nav a:hover { color: #ffb703; }
+
+  /* Top banner */
+  header { background: linear-gradient(rgba(0,109,119,0.65), rgba(230,57,70,0.35)), url("https://upload.wikimedia.org/wikipedia/commons/e/ed/Palolem_beach.jpg") center / cover, #006d77; color: white; padding: 80px 20px; }
+  header h1 { font-size: 45px; }
+
+  h2 { color: #d62839; margin-top: 50px; }
+
+  /* Destination boxes */
+  .card { display: inline-block; vertical-align: top; width: 230px; margin: 10px; padding: 20px;
+          background: white; border-radius: 15px; border-top: 10px solid #ffb703; }
+  .card:hover { background: #dff3f0; }
+  .card img { width: 100%; height: 160px; object-fit: cover; border-radius: 10px; }
+
+  /* Price table */
+  table { margin: auto; border-collapse: collapse; background: white; }
+  th, td { border: 1px solid #006d77; padding: 10px 20px; }
+  th { background: #d62839; color: white; }
+
+  /* Form */
+  input, textarea { width: 250px; padding: 8px; }
+  button { background: #ffb703; border: none; border-radius: 20px; padding: 10px 25px; font-weight: bold; }
+
+  footer { background: #006d77; color: white; padding: 15px; margin-top: 50px; }
+  footer a { color: #ffb703; }
+</style>
+</head>
+<body>
+
+  <nav>
+    <a href="#places">Places</a>
+    <a href="#packages">Packages</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Yatra Diaries</h1>
+    <p>Discover Incredible India: beaches, forts and mountains.</p>
+  </header>
+
+  <h2 id="places">Popular Destinations</h2>
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Palolem_beach.jpg" alt="Palolem beach in Goa">
+    <h3>Goa</h3>
+    <p>Sandy beaches, sea food and old churches.</p>
+  </div>
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Hawa_Mahal_on_a_stormy_afternoon.jpg" alt="Hawa Mahal in Jaipur">
+    <h3>Jaipur</h3>
+    <p>The Pink City, known for forts and markets.</p>
+  </div>
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Solang_valley_mountain_view.jpg" alt="Solang Valley near Manali">
+    <h3>Manali</h3>
+    <p>Snowy peaks, rivers and adventure sports.</p>
+  </div>
+
+  <h2 id="packages">Tour Packages</h2>
+  <table>
+    <tr><th>Place</th><th>Days</th><th>Price</th></tr>
+    <tr><td>Goa</td><td>4</td><td>₹12,000</td></tr>
+    <tr><td>Jaipur</td><td>3</td><td>₹9,000</td></tr>
+    <tr><td>Manali</td><td>5</td><td>₹15,000</td></tr>
+  </table>
+
+  <h2 id="contact">Contact Us</h2>
+  <form>
+    <p><input type="text" placeholder="Your name" required></p>
+    <p><input type="email" placeholder="Your email" required></p>
+    <p><textarea rows="4" placeholder="Your message"></textarea></p>
+    <button type="submit">Send</button>
+  </form>
+
+  <footer>College project made with HTML and CSS. <p>Image sources (Wikimedia Commons): <a href="https://commons.wikimedia.org/wiki/File:Palolem_beach.jpg" target="_blank">Palolem Beach, Goa</a> | <a href="https://commons.wikimedia.org/wiki/File:Hawa_Mahal_on_a_stormy_afternoon.jpg" target="_blank">Hawa Mahal, Jaipur</a> | <a href="https://commons.wikimedia.org/wiki/File:Solang_valley_mountain_view.jpg" target="_blank">Solang Valley, Manali</a></p></footer>
+
+</body>
+</html>
